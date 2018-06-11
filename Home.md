@@ -10,9 +10,16 @@
 - `Search`: As the website Administrator, I am able to search for content in the back office so I can find content / settings / taxonomies easily.
 - `Disable comments on all posts`: As a Website Admin, I am able to disable comments from all posts of the website.
 
+#### Website Configuration (at first start):
+
+- `Configure database connexion`: As a website Admin, I am able to configure the website's database connexion (host, port, user, password) so the website can finish set up and use a datastore for website's content.
+- `Configure locale (translations)`: As a website Admin, I am able to configure the website's locale so the back-office content is translated in the language I want and configure translations in the future.
 
 #### Posts:
 
+- `Visualize posts`: As the website Admin, I am able to view all posts created from back office on the website.
+- `Filter visualized posts`: As the website Admin, I am able to filter visualized posts by different metrics (categories/taxonomies, date of publication, visibility).
+- `Search a post`: As the website Admin, I am able to search for a post by title.
 - `Create Posts`: As the website Administrator, I am able to create posts with a title, a content body (wysiwyg).
 - `Manage post visibility`: As the website Administrator, I am able to manage a post's visibility (whether a post shows up in the front office).
 - `Delete a post`: As the website Administrator, I am able to delete a Post so it no longer visible both in front and back office.
@@ -21,7 +28,15 @@
 - `Schedule post publication`: As the website Administrator, I am able to schedule date when a post will be visible in the front office.
 - `Disable comments on post`: As the website Admin, I am able to disable comments so users can not post comments from front office on given post.
 - `See how many times a post has been viewed`: See Analytics.
+- `Manage taxonomies`: As a website Admin, I am able to assign taxonomies to posts:
+  - `At Post creation`: Website Admin is able to manage taxonomies on post creation screen.
+  - `At Post update`: WebSite Admin is able to manage taxonomies on post update (form) screen.
+  - `In Post listing`: Website Admin is able to manage taxonomies in post listing screen.
 
+#### Taxonomies:
+
+- `See taxonomies`: As the website Admin, I am able to visualize all taxonomies
+- `Create taxonomies`: As the website Admin, I am able to create a taxonomy, 
 
 #### Comments:
 
