@@ -36,7 +36,9 @@
 #### Taxonomies:
 
 - `See taxonomies`: As the website Admin, I am able to visualize all taxonomies
-- `Create taxonomies`: As the website Admin, I am able to create a taxonomy, 
+- `Create taxonomies`: As the website Admin, I am able to create a taxonomy (title)
+- `Edit a taxonomy`: As the website Admin, I am able to edit a taxonomy (change title)
+- `Delete a taxonomy`: As the website Admin, I am able to delete a taxonomy
 
 #### Comments:
 
