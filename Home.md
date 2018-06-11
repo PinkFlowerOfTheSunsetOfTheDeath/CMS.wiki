@@ -45,6 +45,24 @@
 - `See comments (by post)`: As the website Admin, I am able to visualize all comments on a given post posted by users from front-office.
 - `Remove comment`: As the website Admin, I am able to remove comments from posts.
 
+#### Pages:
+
+- `Create Page`: As the website admin, I am able to create a custom page to display in front office
+- `Delete Page`: As the website admin, I am able to delete a custom page
+- `Edit Page`: as the website admin, I am able to edit a page
+- `Customize Page's Slug`: As the website admin, I am able to create a custom slug to access a page from front-office.
+
+#### Block Elements:
+
+- `Create Header/Footer`: As the website admin, I am able to define a Header and a Footer component so I can display it on the website's pages.
+- `Update Header/Footer`: As the website admin, I am able to update a Header / Footer component so I can update the way it is displayed from front office pages.
+
+#### Display:
+
+- `Set a custom theme`: As the website admin, I am able to use a custom theme for website display in front office.
+- `Create a custom theme`: As the website admin/developer, I am able to create a custom theme for the website front-office.
+- `Delete a custom theme`: As the website admin/developer, I am able to delete a custom theme for the website front-office
+
 #### Analytics:
 
 - `See global number of views`: As a website Admin, I am able to view how many times all posts have been viewed.
