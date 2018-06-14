@@ -1,6 +1,6 @@
 # Myte
 
-*** Welcome to the Myte developer Wiki ! ***
+* Welcome to the Myte developer Wiki ! *
 
 Let's discover a freetool based on our contributor's will to transformthe most complicated ideas into an intuitive playground.  You can download the code and run these code at your machine.
 This wiki will guide you to setup our framework and offers an overview on the main features.
@@ -18,9 +18,11 @@ ENJOY
 * A Database server (MySQL, PostgresSQL... e.g.)
 * A local server. You can use [MAMP](https://www.mamp.info/en/) or [WAMP](http://www.wampserver.com/)...
 Or start a php server in command line, e.g.:
+
 ```
 php -S localhost:<port>
 ```  
+
 ### Get our project:
 * Download .zip file from our releases page 
 * Extract folder and open it: you should see a public directory
@@ -31,11 +33,13 @@ E.g. in command line:
 ```
 cd <path_to_folder>/public
 ```
+
 Then
-```
+
 ```
 php -S localhost:<port>
 ``` 
+
 ### Config:
 
 Follow different fields step by step to set your Database config and enter username, password... To create your first user !
