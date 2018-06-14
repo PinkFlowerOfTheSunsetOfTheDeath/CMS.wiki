@@ -1,11 +1,11 @@
 # Myte
 
-*Welcome to the Myte developer Wiki !*
+**Welcome to the Myte developer Wiki !**
 
 Let's discover a freetool based on our contributor's will to transformthe most complicated ideas into an intuitive playground.  You can download the code and run these code at your machine.
 This wiki will guide you to setup our framework and offers an overview on the main features.
 
-*Questions ? please contacts us and write comments ! :-)*
+**Questions ? please contacts us and write comments ! :-)**
 
 ENJOY
 
